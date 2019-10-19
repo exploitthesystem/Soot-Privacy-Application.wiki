@@ -37,3 +37,4 @@ TODO:
 -initially limit our anlysis to the "big API" calls that could clearly cause privacy concerns, but eventually enumerate
 exhaustively all API calls that could violate privacy
 -Is there a paper or other work that performs a security audit or analysis that would list all the APIs we'd care about?
+-Incorporate nice interface in android app that can import existing (installed) .apks for analysis
